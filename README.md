@@ -39,17 +39,3 @@ CyberShield is a Flutter-based security application designed to monitor basic de
 
 ---
 
-## Tech Stack
-- Flutter (Material 3)
-- Dart
-- Provider (state management)
-- Hive (local encrypted storage)
-- local_auth (biometric authentication)
-- encrypt (AES encryption)
-- device_info_plus (device information)
-- http (network requests)
-
----
-
-## Project Structure
-
